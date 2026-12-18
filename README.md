@@ -1,1 +1,55 @@
-# DataCo_Supply_Chin_Perform
+DataCo Supply Chain Performance Dashboard
+
+Project Overview
+
+An interactive Business Intelligence project developed as part of the Digital Egypt Pioneers Initiative (DEPI) Graduation Project.
+
+The project aims to analyze supply chain performance and provide actionable business insights through an interactive Power BI dashboard.
+
+Tools & Technologies
+
+- Microsoft Power BI
+- Power Query
+- DAX
+- Data Modeling
+- Star Schema
+
+Project Workflow
+
+1. Data Cleaning & Transformation
+2. Data Modeling using Star Schema
+3. Building Fact and Dimension Tables
+4. Developing DAX Measures
+5. Interactive Dashboard Development
+6. Business Performance Analysis
+
+Key Analysis Areas
+
+- Sales & Profit Analysis
+- Customer Analysis
+- Order Analysis
+- Product & Category Performance
+- Market & Regional Performance
+- Profit Margin & Business KPIs
+
+Challenges
+
+- Handling large datasets.
+- Identifying and treating missing values.
+- Resolving inconsistent and duplicate records.
+- Optimizing data models and dashboard performance.
+- Developing accurate DAX measures.
+
+Project Deliverables
+
+- Power BI Dashboard (.pbix)
+- Dashboard Screenshots
+- Project Documentation
+
+Developed By
+
+DEPI Graduation Project Team
+
+Program
+
+Digital Egypt Pioneers Initiative (DEPI)
