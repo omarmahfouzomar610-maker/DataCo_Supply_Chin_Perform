@@ -48,19 +48,19 @@ Project Deliverables
 
 Dashboard Preview
 
-Dashboard Screenshot 1
+Dashboard OverViwe
 ![Dashboard 1](WhatsApp%20Image%202026-12-15%20at%2018.45.26.jpeg)
 
-Dashboard Screenshot 2
+Dashboard Sales & Profit
 ![Dashboard 3](WhatsApp%20Image%202026-12-15%20at%2018.48.45.jpeg)
 
-Dashboard Screenshot 3
+Dashboard Customer
 ![Dashboard 4](WhatsApp%20Image%202026-12-15%20at%2018.49.10.jpeg)
 
-Dashboard Screenshot 4
+Dashboard Order
 ![Dashboard 5](WhatsApp%20Image%202026-12-15%20at%2018.49.39.jpeg)
 
-Dashboard Screenshot 5
+Dashboard Digram
 ![Dashboard 2](WhatsApp%20Image%202026-12-15%20at%2018.48.13.jpeg)
 
 Developed By
