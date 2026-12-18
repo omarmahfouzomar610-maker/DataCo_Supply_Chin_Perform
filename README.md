@@ -46,8 +46,24 @@ Project Deliverables
 - Dashboard Screenshots
 - Project Documentation
 
-Developed By
+Dashboard Preview
 
+Dashboard Screenshot 1
+![Dashboard 1](WhatsApp%20Image%202026-12-15%20at%2018.45.26.jpeg)
+
+Dashboard Screenshot 2
+![Dashboard 3](WhatsApp%20Image%202026-12-15%20at%2018.48.45.jpeg)
+
+Dashboard Screenshot 3
+![Dashboard 4](WhatsApp%20Image%202026-12-15%20at%2018.49.10.jpeg)
+
+Dashboard Screenshot 4
+![Dashboard 5](WhatsApp%20Image%202026-12-15%20at%2018.49.39.jpeg)
+
+Dashboard Screenshot 5
+![Dashboard 2](WhatsApp%20Image%202026-12-15%20at%2018.48.13.jpeg)
+
+Developed By
 DEPI Graduation Project Team
 
 Program
